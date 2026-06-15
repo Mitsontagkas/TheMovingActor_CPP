@@ -1,0 +1,18 @@
+# Προσωρινά αρχεία Editor και μεταγλώττισης
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Αρχεία συστήματος
+📌 Content/Developers/
